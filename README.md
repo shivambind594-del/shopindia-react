@@ -1,16 +1,93 @@
-# React + Vite
+# ShopIndia — E-Commerce Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+ShopIndia is a React-based frontend project. This repository is built with React and Vite, with Bootstrap used for styling and Bootstrap Icons for interface icons.
 
-Currently, two official plugins are available:
+> **Project status:** Frontend project. Update this README as the application’s features evolve.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- **React 19** — UI library
+- **JavaScript (ES modules)** — application logic
+- **Bootstrap 5** — styling and responsive layout
+- **Bootstrap Icons** — interface icons
+- **Vite** — development server and production build
+- **Oxlint** — linting
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the Oxlint configuration
+### Prerequisites
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Node.js (current LTS version recommended)
+- npm
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/shivambind594-del/shopindia-react.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd shopindia-react
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local address printed in your terminal (Vite normally uses `http://localhost:5173`).
+
+## Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run Oxlint |
+
+## Project Screenshots
+
+Add screenshots of the actual running application here so visitors can quickly understand the interface.
+
+Suggested structure:
+
+```text
+shopindia-react/
+├── public/
+├── src/
+├── screenshots/
+│   ├── home.png
+│   └── products.png
+└── README.md
+```
+
+When screenshots are added, embed them below. For example:
+
+```md
+![ShopIndia home page](screenshots/home.png)
+```
+
+## About This Project
+
+This repository is part of my frontend development practice and demonstrates the use of React, JavaScript, Bootstrap, and Vite in a web application.
+
+## Developer
+
+**Shivam Bind**
+
+- GitHub: [@shivambind594-del](https://github.com/shivambind594-del)
+- Repository: [shopindia-react](https://github.com/shivambind594-del/shopindia-react)
+
+---
+
+If you find this project useful, feel free to explore the source code and share feedback.
